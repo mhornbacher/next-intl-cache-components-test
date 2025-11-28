@@ -1,0 +1,22 @@
+{
+  "common": {
+    "locale": {
+      "ar-AE": "Arabic",
+      "en-US": "English",
+      "es-US": "Spanish",
+      "fr-FR": "French",
+      "ko-KR": "Korean",
+      "pt-PT": "Portuguese",
+      "ru-RU": "Russian",
+      "zh-CN": "Chinese (Simplified)",
+      "zh-TW": "Chinese (Traditional)"
+    }
+  },
+  "ui": {},
+  "web": {
+    "dateComponent": {
+      "title": "Ordered on {orderDate, date, ::yyyyMdhmmss zzz}"
+    }
+  },
+  "mobile": {}
+}

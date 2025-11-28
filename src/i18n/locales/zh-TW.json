@@ -1,0 +1,20 @@
+{
+  "common": {
+    "locale": {
+      "ar-AE": "阿拉伯語",
+      "en-US": "英文",
+      "es-US": "西班牙文",
+      "fr-FR": "法國",
+      "ko-KR": "韓國的",
+      "pt-PT": "葡萄牙語",
+      "ru-RU": "俄羅斯的",
+      "zh-CN": "中文（简体）",
+      "zh-TW": "中文（繁體）"
+    }
+  },
+  "web": {
+    "dateComponent": {
+      "title": "在 {orderDate, date, ::yyyyMdhmmss zzz} 下訂單"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "common": {
+    "locale": {
+      "ar-AE": "아랍어",
+      "en-US": "영어",
+      "es-US": "스페인어",
+      "fr-FR": "프랑스어",
+      "ko-KR": "한국어",
+      "pt-PT": "포르투갈어",
+      "ru-RU": "러시아어",
+      "zh-CN": "중국어 (간체)",
+      "zh-TW": "중국어 (번체)"
+    }
+  },
+  "web": {
+    "dateComponent": {
+      "title": "{orderDate, date, ::yyyyMdhmmss zzz}에 주문됨"
+    }
+  }
+}

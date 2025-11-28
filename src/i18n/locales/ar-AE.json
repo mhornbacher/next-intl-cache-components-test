@@ -1,0 +1,20 @@
+{
+  "common": {
+    "locale": {
+      "ar-AE": "العربية",
+      "en-US": "الإنجليزية",
+      "es-US": "الإسبانية",
+      "fr-FR": "فرنسي",
+      "ko-KR": "كوري",
+      "pt-PT": "البرتغالية",
+      "ru-RU": "روسي",
+      "zh-CN": "الصينية (المبسطة)",
+      "zh-TW": "الصينية (التقليدية)"
+    }
+  },
+  "web": {
+    "dateComponent": {
+      "title": "تم الطلب في {orderDate, date, ::yyyyMdhmmss zzz}"
+    }
+  }
+}

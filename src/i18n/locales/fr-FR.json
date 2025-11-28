@@ -1,0 +1,20 @@
+{
+  "common": {
+    "locale": {
+      "ar-AE": "Arabe",
+      "en-US": "Anglais",
+      "es-US": "Espagnol",
+      "fr-FR": "Français",
+      "ko-KR": "Coréen",
+      "pt-PT": "Portugais",
+      "ru-RU": "Russe",
+      "zh-CN": "Chinois (simplifié)",
+      "zh-TW": "Chinois (Traditionnel)"
+    }
+  },
+  "web": {
+    "dateComponent": {
+      "title": "Commandé le {orderDate, date, ::yyyyMdhmmss zzz}"
+    }
+  }
+}
